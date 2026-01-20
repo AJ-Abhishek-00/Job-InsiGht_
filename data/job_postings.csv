@@ -1,0 +1,501 @@
+Job_Role,City,Experience_Level,Skills,Salary,Company
+Power BI Developer,Delhi,3-5 Years,"Excel, Python, SQL, Power BI",1600000,Wipro
+Data Scientist,Delhi,3-5 Years,"Python, Power BI, Statistics",1100000,Accenture
+SQL Analyst,Bangalore,1-3 Years,"SQL, Power BI, Statistics",800000,Infosys
+Power BI Developer,Chennai,3-5 Years,"Python, SQL, Tableau",1700000,TCS
+Data Scientist,Delhi,3-5 Years,"Statistics, Excel, SQL, Power BI",1000000,Accenture
+Business Analyst,Hyderabad,Fresher,"Python, Statistics, Power BI",600000,Accenture
+SQL Analyst,Pune,1-3 Years,"Python, Power BI",1100000,Infosys
+Power BI Developer,Delhi,3-5 Years,"Python, Power BI, Tableau",1300000,Accenture
+Data Analyst,Delhi,Fresher,"Statistics, Power BI, Excel",400000,Deloitte
+Data Analyst,Bangalore,3-5 Years,"SQL, Statistics",1200000,TCS
+Data Scientist,Pune,Fresher,"Excel, Python, Statistics, Power BI",700000,TCS
+Power BI Developer,Hyderabad,Fresher,"Excel, Python, SQL, Power BI",600000,TCS
+Data Scientist,Delhi,3-5 Years,"Statistics, Excel, SQL",1600000,Wipro
+Data Analyst,Hyderabad,1-3 Years,"Statistics, SQL",900000,Deloitte
+SQL Analyst,Pune,Fresher,"Python, Tableau",400000,TCS
+SQL Analyst,Chennai,1-3 Years,"Tableau, Excel, Python",1100000,TCS
+Data Analyst,Bangalore,3-5 Years,"SQL, Power BI, Tableau",1600000,Wipro
+Data Analyst,Delhi,Fresher,"Statistics, Python, Power BI, Tableau",500000,TCS
+Power BI Developer,Bangalore,1-3 Years,"Power BI, Python",700000,Wipro
+Data Analyst,Delhi,Fresher,"Tableau, Statistics",500000,Deloitte
+Data Analyst,Bangalore,3-5 Years,"Python, Power BI, Statistics",1500000,Accenture
+Data Scientist,Pune,Fresher,"Python, Power BI, SQL, Excel",500000,Wipro
+Data Analyst,Bangalore,3-5 Years,"Python, SQL, Statistics",1200000,Infosys
+Data Scientist,Pune,3-5 Years,"Tableau, Power BI",1300000,TCS
+Data Analyst,Hyderabad,3-5 Years,"Python, Tableau, Excel, Power BI",1700000,Infosys
+Data Analyst,Chennai,Fresher,"Power BI, SQL, Tableau",600000,TCS
+Data Analyst,Pune,3-5 Years,"SQL, Tableau, Power BI, Statistics",1700000,Accenture
+Power BI Developer,Pune,1-3 Years,"Excel, Statistics",1100000,Infosys
+Business Analyst,Pune,Fresher,"Power BI, SQL",400000,Accenture
+Data Scientist,Bangalore,Fresher,"Python, Excel, SQL, Statistics",600000,Wipro
+Business Analyst,Delhi,1-3 Years,"Power BI, SQL",800000,Accenture
+Data Scientist,Bangalore,Fresher,"Python, Excel, Power BI",400000,Deloitte
+SQL Analyst,Bangalore,1-3 Years,"SQL, Tableau",1000000,TCS
+Data Scientist,Hyderabad,Fresher,"Python, Excel, Tableau",500000,Infosys
+Data Scientist,Hyderabad,1-3 Years,"Excel, SQL, Power BI",1000000,Infosys
+Business Analyst,Pune,1-3 Years,"Statistics, Python",900000,Deloitte
+Power BI Developer,Bangalore,1-3 Years,"Python, SQL, Statistics",700000,Infosys
+Data Scientist,Bangalore,1-3 Years,"Python, Power BI, Excel, SQL",1100000,TCS
+Power BI Developer,Hyderabad,1-3 Years,"SQL, Tableau, Python, Excel",1000000,Accenture
+Power BI Developer,Chennai,Fresher,"Power BI, Python, SQL, Statistics",600000,Accenture
+SQL Analyst,Hyderabad,1-3 Years,"SQL, Tableau, Statistics",900000,Infosys
+Business Analyst,Delhi,1-3 Years,"SQL, Power BI",700000,Infosys
+Data Analyst,Hyderabad,1-3 Years,"Power BI, SQL, Excel",1000000,Deloitte
+SQL Analyst,Pune,1-3 Years,"Excel, Power BI, SQL, Statistics",1000000,TCS
+Power BI Developer,Delhi,1-3 Years,"Statistics, Power BI, SQL",1000000,Infosys
+Business Analyst,Delhi,1-3 Years,"Python, Excel, Tableau, Power BI",600000,Deloitte
+SQL Analyst,Chennai,3-5 Years,"Statistics, SQL, Power BI",1700000,Accenture
+Business Analyst,Pune,Fresher,"Excel, SQL",600000,TCS
+Data Analyst,Hyderabad,3-5 Years,"Python, Statistics",1400000,Wipro
+Business Analyst,Pune,3-5 Years,"Python, Power BI",1500000,Infosys
+Data Scientist,Bangalore,3-5 Years,"Statistics, Excel, Power BI",1700000,Accenture
+Data Analyst,Delhi,Fresher,"Power BI, Tableau",700000,Wipro
+Data Analyst,Pune,1-3 Years,"SQL, Power BI",1000000,TCS
+Data Scientist,Bangalore,1-3 Years,"Power BI, SQL",1000000,Wipro
+Data Scientist,Bangalore,Fresher,"Tableau, SQL",500000,Accenture
+Data Scientist,Hyderabad,3-5 Years,"Statistics, SQL",1200000,Deloitte
+Power BI Developer,Delhi,3-5 Years,"Power BI, Python",1500000,Infosys
+SQL Analyst,Pune,3-5 Years,"Python, Excel",1000000,Infosys
+Business Analyst,Chennai,Fresher,"Power BI, Python",500000,Wipro
+Business Analyst,Hyderabad,Fresher,"SQL, Statistics",500000,Accenture
+Data Analyst,Bangalore,Fresher,"Tableau, Statistics, SQL",600000,Infosys
+Business Analyst,Pune,3-5 Years,"Excel, Statistics, SQL",1500000,Infosys
+Power BI Developer,Chennai,Fresher,"Excel, SQL, Tableau, Power BI",500000,TCS
+Power BI Developer,Bangalore,Fresher,"Python, Power BI",400000,Deloitte
+SQL Analyst,Delhi,1-3 Years,"SQL, Tableau",900000,TCS
+Business Analyst,Bangalore,Fresher,"Power BI, Statistics, Excel",700000,TCS
+Data Scientist,Chennai,1-3 Years,"Tableau, Power BI, SQL",900000,Infosys
+Business Analyst,Chennai,1-3 Years,"Statistics, SQL",600000,TCS
+Data Analyst,Delhi,Fresher,"Excel, Statistics",600000,Deloitte
+Data Analyst,Hyderabad,1-3 Years,"Statistics, Tableau, Excel",600000,TCS
+Business Analyst,Bangalore,3-5 Years,"Excel, Tableau",1000000,Deloitte
+Data Analyst,Hyderabad,Fresher,"Statistics, SQL, Power BI, Excel",700000,TCS
+SQL Analyst,Delhi,1-3 Years,"Power BI, SQL, Excel, Python",700000,Wipro
+Data Analyst,Delhi,1-3 Years,"SQL, Excel",900000,TCS
+Data Analyst,Hyderabad,3-5 Years,"Python, Power BI, Excel, Tableau",1200000,Wipro
+Business Analyst,Chennai,Fresher,"Power BI, Python, Statistics",400000,TCS
+SQL Analyst,Delhi,1-3 Years,"Python, Excel, SQL",900000,Infosys
+Business Analyst,Hyderabad,1-3 Years,"Python, Excel, SQL",600000,TCS
+Power BI Developer,Hyderabad,3-5 Years,"Python, Power BI",1000000,Infosys
+Data Analyst,Chennai,Fresher,"Power BI, Excel, Python",600000,Wipro
+Data Scientist,Pune,3-5 Years,"SQL, Statistics",1700000,Wipro
+Data Scientist,Delhi,1-3 Years,"Statistics, Excel",700000,Accenture
+Business Analyst,Delhi,1-3 Years,"Power BI, SQL",700000,Infosys
+Data Analyst,Hyderabad,Fresher,"Tableau, Excel, Power BI, Statistics",500000,Wipro
+SQL Analyst,Bangalore,1-3 Years,"SQL, Excel",1100000,Infosys
+Power BI Developer,Hyderabad,Fresher,"SQL, Python, Tableau",600000,Wipro
+Power BI Developer,Delhi,1-3 Years,"Python, SQL, Excel",600000,Deloitte
+Power BI Developer,Hyderabad,3-5 Years,"Excel, Power BI",1400000,Accenture
+Data Analyst,Chennai,1-3 Years,"Statistics, Excel, Power BI, SQL",1100000,Infosys
+Data Analyst,Chennai,3-5 Years,"Statistics, Power BI, Excel",1100000,Wipro
+Data Scientist,Delhi,1-3 Years,"Power BI, Excel",1100000,Accenture
+Data Scientist,Bangalore,3-5 Years,"Python, SQL, Statistics, Excel",1100000,Accenture
+Power BI Developer,Pune,3-5 Years,"Power BI, Tableau, Excel",1500000,TCS
+Business Analyst,Pune,1-3 Years,"Statistics, Power BI, SQL, Python",1100000,Accenture
+Data Scientist,Chennai,Fresher,"Tableau, Power BI",500000,Deloitte
+Data Scientist,Chennai,Fresher,"Tableau, Statistics, Excel, SQL",500000,Deloitte
+Business Analyst,Chennai,1-3 Years,"Statistics, Tableau",600000,TCS
+Data Analyst,Pune,3-5 Years,"Excel, Statistics, SQL",1300000,Infosys
+SQL Analyst,Pune,Fresher,"Statistics, SQL, Python",700000,Accenture
+SQL Analyst,Pune,Fresher,"Tableau, Python",400000,Deloitte
+Data Scientist,Pune,1-3 Years,"Power BI, SQL, Tableau",600000,Infosys
+Data Scientist,Delhi,1-3 Years,"SQL, Power BI",700000,Deloitte
+Data Scientist,Pune,1-3 Years,"Python, Tableau, SQL",900000,Deloitte
+Data Analyst,Chennai,1-3 Years,"Statistics, Tableau, SQL, Python",600000,Deloitte
+SQL Analyst,Pune,3-5 Years,"Python, Power BI",1400000,Wipro
+Business Analyst,Bangalore,1-3 Years,"SQL, Statistics, Power BI",1000000,Deloitte
+Power BI Developer,Chennai,Fresher,"Excel, Python, SQL",600000,Deloitte
+Power BI Developer,Pune,1-3 Years,"Python, Excel, Power BI",700000,Deloitte
+Business Analyst,Bangalore,Fresher,"Tableau, SQL, Python, Statistics",400000,Infosys
+Data Analyst,Chennai,3-5 Years,"Excel, Tableau, SQL",1000000,Wipro
+Data Analyst,Delhi,Fresher,"Tableau, Python, Power BI",400000,Wipro
+SQL Analyst,Bangalore,Fresher,"Power BI, Statistics",400000,Wipro
+Power BI Developer,Bangalore,1-3 Years,"Excel, Python, Tableau, Power BI",700000,Wipro
+Data Analyst,Pune,3-5 Years,"Excel, Tableau, SQL, Statistics",1700000,TCS
+Data Analyst,Delhi,3-5 Years,"Power BI, Python, Tableau, Excel",1000000,TCS
+Power BI Developer,Bangalore,Fresher,"Tableau, SQL, Python",400000,TCS
+SQL Analyst,Pune,3-5 Years,"SQL, Power BI, Excel, Python",1500000,Wipro
+Business Analyst,Bangalore,1-3 Years,"Power BI, Excel, Python, Tableau",1100000,Wipro
+Power BI Developer,Bangalore,Fresher,"Python, Excel, Statistics, Tableau",500000,Accenture
+Data Analyst,Chennai,1-3 Years,"SQL, Excel, Power BI, Statistics",800000,Deloitte
+Data Analyst,Delhi,3-5 Years,"Tableau, Statistics, SQL, Power BI",1700000,Wipro
+Power BI Developer,Chennai,Fresher,"Excel, Python, Statistics",400000,Deloitte
+Data Scientist,Delhi,3-5 Years,"Statistics, Power BI",1400000,Accenture
+Data Scientist,Hyderabad,3-5 Years,"SQL, Statistics, Python",1500000,TCS
+Business Analyst,Delhi,3-5 Years,"Power BI, SQL, Python",1500000,Wipro
+Data Analyst,Hyderabad,3-5 Years,"Power BI, Tableau",1000000,TCS
+Data Scientist,Chennai,1-3 Years,"Excel, Python, Power BI",800000,Infosys
+SQL Analyst,Hyderabad,Fresher,"Power BI, Statistics, Excel",500000,Accenture
+SQL Analyst,Hyderabad,1-3 Years,"Excel, Tableau",700000,Accenture
+SQL Analyst,Bangalore,Fresher,"Power BI, Excel, Statistics, Python",700000,Infosys
+Business Analyst,Chennai,1-3 Years,"Excel, SQL, Tableau, Statistics",1000000,Deloitte
+Data Scientist,Pune,Fresher,"Python, Tableau, Excel, Statistics",500000,Deloitte
+Data Analyst,Hyderabad,3-5 Years,"Tableau, SQL, Python, Statistics",1200000,Deloitte
+Data Scientist,Hyderabad,Fresher,"Power BI, Statistics, Excel",400000,TCS
+Data Analyst,Delhi,3-5 Years,"Excel, Statistics, SQL",1300000,Accenture
+Data Scientist,Hyderabad,3-5 Years,"SQL, Statistics",1000000,Infosys
+Data Analyst,Bangalore,3-5 Years,"SQL, Excel, Statistics",1500000,TCS
+Business Analyst,Bangalore,3-5 Years,"Power BI, Excel, Statistics, Tableau",1700000,Infosys
+Data Analyst,Hyderabad,Fresher,"Statistics, Excel, Python",700000,Infosys
+Data Scientist,Delhi,1-3 Years,"Python, SQL, Tableau, Power BI",800000,Infosys
+Data Analyst,Pune,Fresher,"Excel, Python, SQL",600000,Accenture
+Data Analyst,Chennai,Fresher,"Power BI, Excel, Statistics",400000,Infosys
+Power BI Developer,Hyderabad,3-5 Years,"Excel, Python, Power BI, Tableau",1400000,Deloitte
+Business Analyst,Pune,3-5 Years,"Power BI, Tableau, SQL, Python",1400000,Deloitte
+Power BI Developer,Bangalore,3-5 Years,"Tableau, Statistics",1400000,TCS
+Data Analyst,Pune,Fresher,"Python, Power BI, Tableau",400000,TCS
+Data Analyst,Delhi,1-3 Years,"Excel, SQL, Power BI, Tableau",1000000,Deloitte
+SQL Analyst,Pune,1-3 Years,"Tableau, Excel, Python, SQL",600000,Accenture
+Power BI Developer,Pune,Fresher,"Excel, SQL, Python, Power BI",500000,Wipro
+Business Analyst,Bangalore,1-3 Years,"Excel, Statistics",1000000,TCS
+Data Analyst,Pune,1-3 Years,"Python, Excel",700000,TCS
+Data Scientist,Pune,1-3 Years,"Power BI, Excel",700000,Wipro
+Data Analyst,Pune,3-5 Years,"Excel, Tableau",1100000,TCS
+Data Analyst,Delhi,3-5 Years,"Python, Tableau, Statistics, Power BI",1200000,Deloitte
+Business Analyst,Hyderabad,1-3 Years,"SQL, Power BI",600000,Infosys
+SQL Analyst,Delhi,3-5 Years,"Tableau, Python, Statistics",1400000,TCS
+Data Scientist,Chennai,Fresher,"SQL, Excel, Statistics, Tableau",400000,Deloitte
+Business Analyst,Chennai,3-5 Years,"SQL, Tableau, Python, Power BI",1400000,Infosys
+Data Analyst,Pune,3-5 Years,"Tableau, Python, Power BI, Excel",1500000,Infosys
+Power BI Developer,Hyderabad,1-3 Years,"Python, Statistics",1000000,Wipro
+Data Analyst,Bangalore,Fresher,"Statistics, Power BI, Python, Tableau",700000,Wipro
+Business Analyst,Bangalore,1-3 Years,"Tableau, Python, SQL, Power BI",1000000,Accenture
+Power BI Developer,Chennai,1-3 Years,"Power BI, Tableau, Statistics, SQL",1100000,TCS
+Business Analyst,Pune,1-3 Years,"SQL, Python, Power BI",900000,Deloitte
+Power BI Developer,Delhi,3-5 Years,"Excel, Python",1100000,Infosys
+Business Analyst,Delhi,Fresher,"SQL, Statistics, Excel, Power BI",400000,Deloitte
+Data Scientist,Chennai,1-3 Years,"Tableau, Python, Power BI, SQL",800000,TCS
+Power BI Developer,Chennai,Fresher,"Statistics, Python",400000,Deloitte
+Data Scientist,Pune,Fresher,"Statistics, Tableau, Power BI",400000,TCS
+Power BI Developer,Hyderabad,3-5 Years,"SQL, Power BI, Statistics, Tableau",1700000,Wipro
+Business Analyst,Chennai,3-5 Years,"Power BI, Statistics, SQL, Python",1300000,TCS
+Data Analyst,Chennai,Fresher,"Statistics, Tableau, SQL",400000,Deloitte
+Business Analyst,Pune,Fresher,"Python, Power BI",600000,Wipro
+SQL Analyst,Bangalore,Fresher,"Statistics, Excel, Tableau",400000,TCS
+Power BI Developer,Bangalore,1-3 Years,"Power BI, SQL, Python, Tableau",700000,Accenture
+Data Analyst,Hyderabad,Fresher,"Excel, Power BI",700000,Infosys
+Business Analyst,Hyderabad,1-3 Years,"Python, Excel, Power BI",600000,Wipro
+SQL Analyst,Pune,3-5 Years,"Tableau, SQL, Excel",1000000,Infosys
+Power BI Developer,Hyderabad,1-3 Years,"Python, Tableau, SQL",1100000,Infosys
+Data Scientist,Bangalore,1-3 Years,"Python, Excel, Statistics",1000000,TCS
+SQL Analyst,Pune,1-3 Years,"SQL, Power BI, Tableau, Python",1000000,Wipro
+Power BI Developer,Hyderabad,1-3 Years,"SQL, Statistics, Python",800000,Accenture
+Business Analyst,Pune,3-5 Years,"Excel, SQL",1400000,Infosys
+SQL Analyst,Chennai,Fresher,"Power BI, Python, SQL",600000,TCS
+Power BI Developer,Hyderabad,Fresher,"Python, Statistics, Tableau",500000,Infosys
+Data Scientist,Pune,1-3 Years,"Statistics, SQL, Python",1000000,TCS
+Data Scientist,Hyderabad,1-3 Years,"Python, Power BI, Tableau, Statistics",1000000,Deloitte
+SQL Analyst,Bangalore,1-3 Years,"Python, Statistics, SQL",600000,Accenture
+Business Analyst,Bangalore,3-5 Years,"Tableau, Statistics",1400000,TCS
+Power BI Developer,Chennai,Fresher,"Python, Excel, Tableau, Statistics",700000,Infosys
+SQL Analyst,Hyderabad,1-3 Years,"Statistics, SQL",600000,TCS
+Power BI Developer,Chennai,Fresher,"SQL, Power BI, Python, Excel",400000,Accenture
+Power BI Developer,Chennai,3-5 Years,"Power BI, Python",1600000,Deloitte
+Power BI Developer,Hyderabad,Fresher,"SQL, Excel",400000,TCS
+Data Scientist,Chennai,1-3 Years,"Python, Excel",600000,Infosys
+SQL Analyst,Bangalore,3-5 Years,"Python, Excel, Tableau, Statistics",1600000,Deloitte
+Power BI Developer,Hyderabad,1-3 Years,"Excel, Statistics, Power BI, Python",1000000,Deloitte
+Business Analyst,Bangalore,3-5 Years,"Python, Tableau, Excel, Statistics",1100000,TCS
+Business Analyst,Bangalore,3-5 Years,"SQL, Power BI",1600000,Deloitte
+SQL Analyst,Bangalore,1-3 Years,"Power BI, Python, Statistics",600000,TCS
+Data Analyst,Bangalore,Fresher,"SQL, Excel",700000,Infosys
+SQL Analyst,Chennai,1-3 Years,"Excel, Power BI, Python, Tableau",800000,Deloitte
+Data Scientist,Bangalore,1-3 Years,"Excel, SQL, Statistics",700000,Deloitte
+Data Scientist,Chennai,Fresher,"SQL, Power BI",700000,Infosys
+Data Scientist,Pune,1-3 Years,"Excel, Power BI, Python",1000000,Infosys
+Business Analyst,Chennai,Fresher,"Power BI, Statistics",700000,Deloitte
+Power BI Developer,Chennai,3-5 Years,"Tableau, Python, Power BI, Excel",1400000,Deloitte
+Data Scientist,Delhi,3-5 Years,"Python, SQL",1400000,Deloitte
+Data Scientist,Hyderabad,1-3 Years,"Power BI, Python",1000000,Accenture
+Data Scientist,Hyderabad,1-3 Years,"Power BI, Excel, Statistics",1100000,Wipro
+Power BI Developer,Hyderabad,3-5 Years,"Excel, Power BI",1300000,Accenture
+Power BI Developer,Bangalore,Fresher,"Python, Excel, SQL",400000,Accenture
+Data Analyst,Hyderabad,Fresher,"Power BI, Tableau, Excel, Python",700000,TCS
+Business Analyst,Pune,Fresher,"Python, SQL, Statistics",400000,Infosys
+Data Scientist,Chennai,1-3 Years,"Statistics, Excel",900000,Infosys
+Data Analyst,Delhi,Fresher,"Python, SQL, Statistics",600000,Infosys
+Data Analyst,Delhi,Fresher,"Excel, Tableau",400000,Infosys
+Data Scientist,Hyderabad,1-3 Years,"Tableau, SQL",900000,Wipro
+Power BI Developer,Hyderabad,1-3 Years,"SQL, Power BI, Python",900000,Wipro
+Data Analyst,Bangalore,3-5 Years,"Power BI, SQL, Tableau",1100000,Accenture
+SQL Analyst,Chennai,3-5 Years,"Python, Excel",1400000,Infosys
+Data Scientist,Hyderabad,3-5 Years,"Excel, Tableau, SQL",1500000,Accenture
+Power BI Developer,Hyderabad,Fresher,"Statistics, Excel",500000,TCS
+Power BI Developer,Bangalore,3-5 Years,"Statistics, Python, SQL",1300000,Accenture
+Data Analyst,Bangalore,1-3 Years,"Python, Tableau",600000,Deloitte
+Power BI Developer,Chennai,1-3 Years,"Tableau, SQL",1000000,Infosys
+Data Analyst,Delhi,1-3 Years,"SQL, Excel, Power BI, Tableau",900000,Infosys
+Power BI Developer,Hyderabad,3-5 Years,"Python, Excel, SQL",1400000,Accenture
+Business Analyst,Chennai,3-5 Years,"Excel, Tableau",1700000,Infosys
+Data Scientist,Chennai,1-3 Years,"Python, Excel",800000,Infosys
+Power BI Developer,Hyderabad,1-3 Years,"Power BI, Excel",900000,TCS
+SQL Analyst,Chennai,3-5 Years,"Power BI, SQL, Excel, Tableau",1700000,Deloitte
+Business Analyst,Chennai,Fresher,"SQL, Power BI, Python, Statistics",500000,Accenture
+Business Analyst,Delhi,3-5 Years,"Python, Statistics, Excel",1600000,Wipro
+Data Scientist,Delhi,3-5 Years,"Power BI, Tableau, Excel",1100000,Deloitte
+Data Analyst,Pune,Fresher,"Statistics, Power BI, SQL, Excel",600000,Accenture
+Data Analyst,Chennai,3-5 Years,"Power BI, SQL",1300000,Accenture
+Business Analyst,Delhi,3-5 Years,"Python, SQL, Excel",1500000,Deloitte
+SQL Analyst,Delhi,1-3 Years,"Excel, Tableau, Statistics, Python",1000000,Infosys
+Business Analyst,Delhi,Fresher,"Excel, Power BI",400000,Infosys
+SQL Analyst,Delhi,Fresher,"SQL, Statistics, Tableau, Power BI",700000,Deloitte
+Business Analyst,Chennai,1-3 Years,"Statistics, SQL, Excel",700000,Deloitte
+Business Analyst,Delhi,Fresher,"Power BI, SQL",700000,Deloitte
+Data Analyst,Hyderabad,1-3 Years,"SQL, Python, Power BI",700000,Wipro
+Data Analyst,Bangalore,3-5 Years,"SQL, Statistics",1400000,Deloitte
+Data Analyst,Pune,Fresher,"SQL, Tableau",700000,Deloitte
+Business Analyst,Chennai,3-5 Years,"SQL, Python, Tableau, Excel",1100000,Deloitte
+SQL Analyst,Hyderabad,1-3 Years,"SQL, Statistics, Tableau, Power BI",700000,Infosys
+Data Scientist,Bangalore,1-3 Years,"Power BI, Excel, SQL",1100000,Infosys
+Business Analyst,Delhi,3-5 Years,"Excel, SQL, Power BI",1700000,Accenture
+Business Analyst,Pune,1-3 Years,"Tableau, Excel, Statistics, Power BI",800000,Accenture
+Business Analyst,Bangalore,1-3 Years,"Tableau, SQL, Power BI",600000,Deloitte
+Data Scientist,Hyderabad,1-3 Years,"Tableau, SQL, Power BI, Statistics",1000000,Deloitte
+SQL Analyst,Chennai,3-5 Years,"Excel, Tableau, SQL",1400000,Deloitte
+Business Analyst,Hyderabad,Fresher,"Statistics, Python",600000,Accenture
+SQL Analyst,Pune,Fresher,"Excel, Statistics",600000,Deloitte
+Power BI Developer,Bangalore,Fresher,"Power BI, Tableau, Python, Excel",400000,Wipro
+Data Analyst,Chennai,3-5 Years,"Tableau, Excel, Statistics",1700000,Wipro
+Data Scientist,Hyderabad,Fresher,"Statistics, Power BI",500000,Infosys
+Power BI Developer,Bangalore,1-3 Years,"Power BI, Tableau, Excel",800000,Wipro
+Data Scientist,Delhi,1-3 Years,"Python, Power BI, SQL, Statistics",1100000,Wipro
+Business Analyst,Delhi,1-3 Years,"Python, Power BI",900000,Accenture
+Data Analyst,Delhi,Fresher,"Python, Statistics, Power BI, SQL",400000,Infosys
+Power BI Developer,Chennai,1-3 Years,"Python, Tableau, Excel",900000,Wipro
+Data Analyst,Pune,1-3 Years,"Statistics, Power BI",900000,Wipro
+SQL Analyst,Chennai,1-3 Years,"Tableau, Excel, Power BI, SQL",600000,Wipro
+Power BI Developer,Pune,3-5 Years,"Tableau, Power BI, Statistics, SQL",1000000,Accenture
+Power BI Developer,Pune,3-5 Years,"SQL, Python, Tableau",1100000,Deloitte
+Data Analyst,Chennai,Fresher,"Statistics, Excel, Tableau",500000,Deloitte
+Data Analyst,Pune,Fresher,"Python, Excel, Statistics, SQL",500000,Wipro
+SQL Analyst,Delhi,Fresher,"Power BI, Statistics",500000,Infosys
+Power BI Developer,Hyderabad,3-5 Years,"Power BI, Tableau",1500000,Accenture
+Power BI Developer,Chennai,Fresher,"Power BI, SQL, Tableau, Statistics",700000,Accenture
+Business Analyst,Chennai,3-5 Years,"Power BI, Python, Tableau, Statistics",1100000,TCS
+SQL Analyst,Chennai,Fresher,"Python, Tableau",600000,TCS
+SQL Analyst,Chennai,1-3 Years,"Python, Tableau",1000000,Infosys
+Business Analyst,Chennai,1-3 Years,"Power BI, Excel",800000,Infosys
+SQL Analyst,Bangalore,3-5 Years,"SQL, Power BI, Statistics, Excel",1000000,TCS
+Business Analyst,Delhi,3-5 Years,"SQL, Power BI, Excel",1100000,Accenture
+Business Analyst,Pune,Fresher,"Excel, Power BI, SQL, Tableau",500000,Infosys
+Data Analyst,Hyderabad,Fresher,"Tableau, Power BI",700000,Wipro
+SQL Analyst,Chennai,3-5 Years,"Python, Statistics, Tableau",1200000,TCS
+SQL Analyst,Chennai,1-3 Years,"Python, Tableau, Power BI, SQL",1000000,Accenture
+Power BI Developer,Pune,Fresher,"Tableau, Power BI",500000,TCS
+Data Scientist,Chennai,Fresher,"Python, Statistics, Tableau",600000,TCS
+Data Scientist,Hyderabad,3-5 Years,"Python, Excel, SQL, Statistics",1700000,Accenture
+Power BI Developer,Bangalore,Fresher,"Statistics, Power BI",500000,Wipro
+SQL Analyst,Pune,3-5 Years,"SQL, Statistics, Tableau",1700000,Deloitte
+Power BI Developer,Pune,Fresher,"Tableau, SQL, Python",600000,TCS
+SQL Analyst,Delhi,Fresher,"Python, Power BI, Statistics",600000,Wipro
+Data Scientist,Delhi,Fresher,"Tableau, Power BI, SQL, Statistics",500000,Deloitte
+Data Scientist,Delhi,Fresher,"Python, Statistics",700000,TCS
+Data Scientist,Hyderabad,3-5 Years,"Python, Excel",1300000,Infosys
+SQL Analyst,Chennai,1-3 Years,"Excel, Statistics, SQL",800000,Infosys
+Business Analyst,Pune,Fresher,"Excel, SQL, Power BI, Tableau",600000,Wipro
+Data Scientist,Bangalore,Fresher,"Statistics, Python, Tableau",500000,TCS
+Power BI Developer,Chennai,Fresher,"Tableau, Statistics, Python, SQL",500000,Deloitte
+Data Scientist,Bangalore,Fresher,"Tableau, Power BI",400000,Wipro
+Power BI Developer,Delhi,3-5 Years,"Excel, Tableau, Statistics",1600000,Wipro
+Data Scientist,Hyderabad,1-3 Years,"Power BI, Tableau, SQL",800000,Wipro
+Power BI Developer,Bangalore,Fresher,"Excel, Tableau, Statistics",600000,Infosys
+Data Scientist,Bangalore,Fresher,"SQL, Tableau, Excel, Power BI",700000,Wipro
+Power BI Developer,Delhi,Fresher,"Power BI, SQL",700000,TCS
+Data Scientist,Delhi,3-5 Years,"Tableau, SQL",1300000,Infosys
+Data Analyst,Delhi,1-3 Years,"Power BI, Excel, Statistics",1100000,Accenture
+Data Scientist,Pune,1-3 Years,"SQL, Power BI, Excel",900000,TCS
+SQL Analyst,Delhi,Fresher,"Tableau, SQL",700000,TCS
+SQL Analyst,Chennai,1-3 Years,"Tableau, Excel, Statistics",1000000,Wipro
+Power BI Developer,Bangalore,Fresher,"Python, Power BI, SQL, Tableau",400000,Wipro
+Power BI Developer,Hyderabad,1-3 Years,"Tableau, SQL, Power BI, Excel",1100000,TCS
+Business Analyst,Bangalore,Fresher,"Python, Statistics, Tableau",500000,TCS
+Data Analyst,Delhi,Fresher,"Tableau, SQL",700000,TCS
+SQL Analyst,Delhi,1-3 Years,"Tableau, Excel",900000,TCS
+Business Analyst,Delhi,Fresher,"Python, Excel",400000,TCS
+SQL Analyst,Bangalore,Fresher,"SQL, Python",400000,Deloitte
+Data Scientist,Pune,3-5 Years,"Excel, SQL",1700000,Deloitte
+SQL Analyst,Delhi,Fresher,"Excel, Python",700000,TCS
+Data Scientist,Delhi,3-5 Years,"Statistics, Power BI, Tableau, SQL",1300000,TCS
+Power BI Developer,Hyderabad,Fresher,"Power BI, SQL, Tableau, Python",500000,Wipro
+Data Analyst,Hyderabad,3-5 Years,"Excel, Statistics",1400000,Infosys
+Business Analyst,Pune,1-3 Years,"Tableau, Statistics",1000000,Infosys
+SQL Analyst,Pune,1-3 Years,"Excel, Tableau, Power BI",600000,Deloitte
+Business Analyst,Delhi,Fresher,"Excel, SQL, Tableau",700000,Deloitte
+Data Scientist,Hyderabad,3-5 Years,"Statistics, Power BI",1300000,Accenture
+Business Analyst,Pune,3-5 Years,"Tableau, Statistics, SQL, Excel",1000000,Accenture
+Power BI Developer,Bangalore,3-5 Years,"Statistics, SQL, Python",1000000,TCS
+Power BI Developer,Pune,Fresher,"Tableau, Python, Power BI",600000,Wipro
+Data Scientist,Bangalore,Fresher,"Power BI, Python, Statistics",600000,Accenture
+Data Analyst,Delhi,1-3 Years,"SQL, Python",900000,Infosys
+Data Scientist,Pune,3-5 Years,"Excel, Python, Statistics",1600000,Deloitte
+Business Analyst,Delhi,1-3 Years,"Statistics, Power BI",1100000,Accenture
+Business Analyst,Chennai,Fresher,"Python, SQL",700000,TCS
+SQL Analyst,Chennai,Fresher,"Power BI, Excel",500000,Deloitte
+Data Scientist,Pune,3-5 Years,"Excel, Python, Statistics",1400000,Accenture
+SQL Analyst,Chennai,3-5 Years,"Statistics, SQL, Tableau, Python",1400000,Wipro
+SQL Analyst,Hyderabad,3-5 Years,"Statistics, Excel, SQL, Power BI",1500000,TCS
+Business Analyst,Pune,Fresher,"SQL, Power BI, Statistics, Python",700000,Wipro
+Data Scientist,Delhi,1-3 Years,"Excel, Python, SQL, Power BI",1100000,Wipro
+Power BI Developer,Delhi,Fresher,"Power BI, Python",600000,Wipro
+Business Analyst,Chennai,1-3 Years,"Tableau, Python, Power BI, Statistics",1100000,Wipro
+Data Scientist,Bangalore,3-5 Years,"Tableau, Excel, SQL",1100000,Accenture
+Data Scientist,Chennai,3-5 Years,"SQL, Statistics",1000000,TCS
+Data Analyst,Pune,3-5 Years,"SQL, Tableau, Excel",1500000,Deloitte
+Business Analyst,Delhi,1-3 Years,"Statistics, Python, Excel, Tableau",900000,Infosys
+Data Analyst,Pune,1-3 Years,"Python, Excel",700000,TCS
+Data Scientist,Bangalore,Fresher,"Power BI, SQL",700000,TCS
+Data Analyst,Chennai,3-5 Years,"Statistics, Power BI, Excel",1300000,Wipro
+Data Scientist,Pune,1-3 Years,"Statistics, Power BI",800000,Infosys
+Data Analyst,Hyderabad,1-3 Years,"Power BI, Python, Statistics",900000,Infosys
+Data Scientist,Pune,1-3 Years,"Power BI, SQL",1000000,Deloitte
+SQL Analyst,Pune,Fresher,"Excel, Tableau, Power BI, SQL",600000,Infosys
+Business Analyst,Chennai,1-3 Years,"Python, Power BI, Tableau",1000000,Accenture
+SQL Analyst,Pune,3-5 Years,"Power BI, Python, Statistics",1200000,TCS
+Power BI Developer,Bangalore,3-5 Years,"Excel, Power BI",1700000,TCS
+Business Analyst,Bangalore,1-3 Years,"Power BI, SQL",800000,TCS
+Data Analyst,Pune,3-5 Years,"Statistics, Python",1200000,Deloitte
+Data Scientist,Bangalore,1-3 Years,"Statistics, Excel, Power BI, SQL",1000000,TCS
+Power BI Developer,Pune,Fresher,"Statistics, Excel, Power BI, Python",400000,TCS
+Power BI Developer,Pune,Fresher,"SQL, Excel, Power BI, Tableau",700000,Deloitte
+Business Analyst,Bangalore,Fresher,"Tableau, SQL, Statistics",500000,Wipro
+Power BI Developer,Bangalore,3-5 Years,"Power BI, Statistics",1600000,Infosys
+Data Analyst,Bangalore,1-3 Years,"SQL, Power BI, Tableau, Excel",1000000,Deloitte
+Business Analyst,Bangalore,3-5 Years,"Statistics, Tableau, Python",1700000,TCS
+Power BI Developer,Delhi,3-5 Years,"Excel, Power BI, SQL, Statistics",1100000,Deloitte
+Power BI Developer,Delhi,1-3 Years,"Python, Power BI, Excel",600000,Accenture
+Business Analyst,Pune,Fresher,"Tableau, Power BI, SQL, Excel",700000,Deloitte
+Data Scientist,Bangalore,1-3 Years,"Tableau, SQL, Power BI",600000,Accenture
+Business Analyst,Chennai,3-5 Years,"Python, Statistics, Excel",1000000,Infosys
+SQL Analyst,Delhi,Fresher,"Tableau, Power BI",700000,Wipro
+SQL Analyst,Chennai,Fresher,"Statistics, SQL, Tableau, Python",400000,TCS
+SQL Analyst,Pune,3-5 Years,"Statistics, Power BI",1400000,Accenture
+Power BI Developer,Hyderabad,1-3 Years,"Statistics, Python",900000,TCS
+Data Analyst,Pune,1-3 Years,"Power BI, Excel, Tableau, Statistics",800000,Deloitte
+Data Scientist,Pune,Fresher,"SQL, Python",400000,Accenture
+Power BI Developer,Bangalore,3-5 Years,"Power BI, Excel, Statistics, Tableau",1400000,Accenture
+Power BI Developer,Bangalore,3-5 Years,"Statistics, Excel, Power BI",1600000,Deloitte
+Business Analyst,Delhi,1-3 Years,"Python, Power BI",1000000,Wipro
+SQL Analyst,Chennai,Fresher,"SQL, Statistics, Power BI, Tableau",500000,Wipro
+Power BI Developer,Chennai,1-3 Years,"Python, SQL",1100000,TCS
+Power BI Developer,Pune,Fresher,"Python, Statistics",500000,Infosys
+Business Analyst,Chennai,3-5 Years,"Excel, Statistics",1200000,Deloitte
+Business Analyst,Hyderabad,3-5 Years,"Tableau, Python",1200000,TCS
+Data Scientist,Chennai,1-3 Years,"Power BI, SQL, Statistics",900000,Deloitte
+Power BI Developer,Chennai,1-3 Years,"Python, Statistics, SQL, Excel",700000,Wipro
+SQL Analyst,Pune,Fresher,"Statistics, SQL",700000,TCS
+Data Scientist,Hyderabad,3-5 Years,"SQL, Excel",1300000,Accenture
+SQL Analyst,Pune,3-5 Years,"Statistics, Excel",1400000,Accenture
+SQL Analyst,Chennai,Fresher,"Power BI, Tableau, Statistics, Python",500000,Infosys
+SQL Analyst,Chennai,3-5 Years,"SQL, Tableau, Excel",1100000,TCS
+Data Analyst,Hyderabad,Fresher,"Statistics, SQL",600000,Deloitte
+Data Scientist,Chennai,1-3 Years,"SQL, Python, Statistics, Excel",700000,Deloitte
+SQL Analyst,Chennai,3-5 Years,"Tableau, Power BI, Python",1700000,TCS
+Data Scientist,Chennai,1-3 Years,"Tableau, Python",1000000,TCS
+Data Scientist,Pune,3-5 Years,"Statistics, Power BI",1200000,Infosys
+Data Analyst,Bangalore,3-5 Years,"Statistics, SQL",1400000,TCS
+Data Analyst,Delhi,Fresher,"Excel, Power BI, SQL",600000,Deloitte
+SQL Analyst,Chennai,3-5 Years,"Power BI, Python, SQL, Tableau",1600000,Accenture
+Data Analyst,Delhi,Fresher,"Power BI, Python, Excel, Tableau",400000,Wipro
+Data Scientist,Bangalore,1-3 Years,"Tableau, Python, SQL, Power BI",1100000,Deloitte
+Data Analyst,Pune,3-5 Years,"Python, Tableau, Power BI, Excel",1600000,TCS
+Data Analyst,Pune,1-3 Years,"SQL, Tableau, Power BI",800000,Deloitte
+SQL Analyst,Bangalore,Fresher,"SQL, Tableau, Statistics, Excel",600000,Infosys
+Data Scientist,Bangalore,3-5 Years,"Excel, Power BI, Python, Statistics",1100000,Wipro
+Data Analyst,Delhi,Fresher,"SQL, Power BI",400000,TCS
+Power BI Developer,Delhi,3-5 Years,"Statistics, Excel",1700000,Accenture
+Business Analyst,Bangalore,3-5 Years,"Python, Tableau, SQL, Statistics",1000000,Infosys
+SQL Analyst,Chennai,3-5 Years,"Statistics, SQL",1200000,Deloitte
+Data Analyst,Delhi,3-5 Years,"SQL, Python, Excel",1100000,TCS
+Power BI Developer,Chennai,3-5 Years,"Tableau, SQL, Excel",1600000,Wipro
+Business Analyst,Pune,3-5 Years,"Power BI, SQL, Tableau",1500000,Deloitte
+Data Scientist,Delhi,3-5 Years,"Power BI, SQL",1500000,Deloitte
+Data Scientist,Bangalore,1-3 Years,"Excel, Tableau, Statistics",700000,Accenture
+Data Analyst,Delhi,1-3 Years,"Tableau, Python, SQL, Excel",900000,Deloitte
+Business Analyst,Hyderabad,Fresher,"Power BI, Excel",500000,Infosys
+SQL Analyst,Chennai,1-3 Years,"Excel, Power BI",800000,TCS
+Power BI Developer,Pune,3-5 Years,"Tableau, Excel, Statistics",1700000,Infosys
+Business Analyst,Pune,3-5 Years,"Python, Excel, SQL, Statistics",1200000,TCS
+Power BI Developer,Chennai,3-5 Years,"Power BI, Python, Excel, Statistics",1500000,Wipro
+Business Analyst,Bangalore,Fresher,"Statistics, SQL, Tableau",500000,Deloitte
+Power BI Developer,Bangalore,3-5 Years,"Tableau, Excel, Power BI",1500000,Wipro
+SQL Analyst,Pune,1-3 Years,"SQL, Power BI, Excel",1000000,Accenture
+Data Analyst,Bangalore,3-5 Years,"Power BI, Statistics",1100000,TCS
+Business Analyst,Hyderabad,3-5 Years,"Statistics, Python, Tableau",1600000,TCS
+Power BI Developer,Chennai,Fresher,"Statistics, Excel, Tableau, SQL",700000,TCS
+Data Scientist,Bangalore,Fresher,"Statistics, Tableau, Power BI",400000,Accenture
+Data Analyst,Bangalore,1-3 Years,"Tableau, Python",700000,Wipro
+Business Analyst,Bangalore,3-5 Years,"Power BI, Python, Excel",1200000,Accenture
+Data Scientist,Delhi,1-3 Years,"Tableau, Statistics, Excel, Power BI",800000,Infosys
+Data Analyst,Bangalore,Fresher,"Excel, SQL, Tableau",700000,TCS
+SQL Analyst,Bangalore,1-3 Years,"Power BI, Excel, Statistics, Python",800000,Accenture
+Business Analyst,Chennai,1-3 Years,"Power BI, Python, Statistics, SQL",1100000,Wipro
+Business Analyst,Bangalore,Fresher,"Excel, Python, Statistics",600000,Wipro
+Business Analyst,Bangalore,Fresher,"SQL, Power BI, Python",400000,Infosys
+Power BI Developer,Delhi,1-3 Years,"SQL, Python, Excel, Statistics",900000,Deloitte
+Data Analyst,Chennai,3-5 Years,"Excel, SQL, Power BI",1300000,TCS
+SQL Analyst,Delhi,1-3 Years,"Statistics, Excel, Power BI",600000,TCS
+SQL Analyst,Delhi,Fresher,"Python, SQL, Excel",400000,Deloitte
+Business Analyst,Bangalore,3-5 Years,"Excel, Tableau, SQL, Power BI",1400000,Deloitte
+SQL Analyst,Chennai,3-5 Years,"Excel, SQL, Statistics, Power BI",1400000,Accenture
+Business Analyst,Bangalore,1-3 Years,"Tableau, Python",1100000,Infosys
+Business Analyst,Chennai,3-5 Years,"Statistics, Tableau, Power BI",1600000,Wipro
+Power BI Developer,Pune,Fresher,"Tableau, SQL",700000,Infosys
+Data Analyst,Delhi,1-3 Years,"Statistics, Excel, Python",1000000,Deloitte
+Data Analyst,Delhi,Fresher,"Statistics, Excel",500000,TCS
+Data Scientist,Hyderabad,Fresher,"Power BI, Excel, SQL, Statistics",600000,TCS
+Data Scientist,Delhi,3-5 Years,"Python, Excel, SQL, Power BI",1700000,TCS
+Power BI Developer,Bangalore,Fresher,"Tableau, SQL",400000,Deloitte
+Data Scientist,Pune,1-3 Years,"Excel, SQL",1100000,TCS
+Business Analyst,Pune,1-3 Years,"Tableau, SQL, Python",900000,Accenture
+Power BI Developer,Bangalore,Fresher,"Power BI, Tableau",600000,Accenture
+SQL Analyst,Pune,1-3 Years,"Python, Excel",800000,Accenture
+Data Scientist,Chennai,3-5 Years,"Python, Excel, Tableau",1500000,TCS
+Data Analyst,Chennai,3-5 Years,"Power BI, SQL, Statistics",1100000,Deloitte
+SQL Analyst,Hyderabad,Fresher,"SQL, Statistics, Python, Excel",600000,Accenture
+Data Analyst,Chennai,1-3 Years,"Statistics, Tableau",800000,Deloitte
+Business Analyst,Chennai,1-3 Years,"Power BI, Python",1000000,Wipro
+Data Scientist,Bangalore,Fresher,"Tableau, Python, Power BI, Statistics",700000,TCS
+Business Analyst,Hyderabad,1-3 Years,"Power BI, Excel, Python, Tableau",1100000,TCS
+Data Scientist,Pune,1-3 Years,"Power BI, SQL",1100000,Deloitte
+Data Scientist,Chennai,3-5 Years,"Python, Statistics, Excel",1700000,Accenture
+Business Analyst,Delhi,Fresher,"SQL, Excel",400000,Accenture
+Business Analyst,Bangalore,1-3 Years,"Python, Power BI, Excel, SQL",800000,TCS
+SQL Analyst,Pune,3-5 Years,"Excel, Python",1200000,Wipro
+SQL Analyst,Delhi,Fresher,"SQL, Statistics, Python, Tableau",500000,Wipro
+Power BI Developer,Delhi,3-5 Years,"Tableau, Excel, Power BI",1700000,Wipro
+Business Analyst,Pune,3-5 Years,"Excel, Python",1300000,Deloitte
+SQL Analyst,Pune,3-5 Years,"Excel, Statistics, Python",1700000,Wipro
+Data Scientist,Hyderabad,3-5 Years,"Excel, SQL",1100000,Accenture
+Data Analyst,Hyderabad,1-3 Years,"SQL, Python",700000,Wipro
+Business Analyst,Pune,Fresher,"SQL, Excel",500000,Infosys
+Data Scientist,Bangalore,3-5 Years,"Tableau, Statistics",1500000,Infosys
+Power BI Developer,Hyderabad,Fresher,"Python, Excel, SQL, Tableau",500000,Wipro
+Power BI Developer,Hyderabad,1-3 Years,"Power BI, Statistics",700000,Accenture
+Business Analyst,Pune,3-5 Years,"Python, Power BI, SQL",1000000,Accenture
+Power BI Developer,Pune,3-5 Years,"Excel, SQL",1700000,TCS
+Data Scientist,Pune,Fresher,"SQL, Tableau, Power BI",400000,Accenture
+Power BI Developer,Delhi,3-5 Years,"Excel, Power BI",1500000,Wipro
+Business Analyst,Hyderabad,3-5 Years,"Python, Tableau, Statistics",1700000,Infosys
+Power BI Developer,Delhi,3-5 Years,"Tableau, SQL",1200000,Deloitte
+Power BI Developer,Hyderabad,3-5 Years,"Power BI, SQL",1500000,Accenture
+Business Analyst,Hyderabad,3-5 Years,"Statistics, Python, Tableau, SQL",1700000,Infosys
+Data Scientist,Chennai,1-3 Years,"SQL, Tableau, Excel, Power BI",700000,TCS
+Business Analyst,Delhi,1-3 Years,"Power BI, Excel",900000,TCS
+Business Analyst,Delhi,Fresher,"Statistics, Tableau",400000,TCS
+Power BI Developer,Chennai,1-3 Years,"Tableau, Statistics, SQL, Power BI",900000,Wipro
+Data Analyst,Delhi,Fresher,"Excel, Statistics",400000,Accenture
+Business Analyst,Chennai,3-5 Years,"Python, Excel",1700000,Accenture
+SQL Analyst,Pune,3-5 Years,"Python, Power BI",1400000,TCS
+Data Scientist,Hyderabad,3-5 Years,"SQL, Tableau, Statistics, Power BI",1600000,Deloitte
+Power BI Developer,Bangalore,3-5 Years,"Excel, Python",1500000,Accenture
+SQL Analyst,Delhi,3-5 Years,"Statistics, Power BI, Tableau",1500000,Accenture
+Data Analyst,Bangalore,3-5 Years,"Power BI, Statistics",1400000,Wipro
+Business Analyst,Pune,Fresher,"SQL, Power BI, Statistics, Excel",700000,Infosys
+Business Analyst,Bangalore,1-3 Years,"Excel, Power BI, Statistics, Python",700000,Deloitte
+Data Scientist,Delhi,1-3 Years,"SQL, Statistics",900000,Infosys
+Power BI Developer,Delhi,3-5 Years,"Power BI, SQL, Tableau",1600000,TCS
+Power BI Developer,Pune,3-5 Years,"Power BI, SQL, Tableau",1000000,TCS
+Data Scientist,Chennai,Fresher,"Statistics, Python, Excel, Tableau",600000,TCS
+Data Analyst,Hyderabad,Fresher,"Excel, Power BI",700000,Wipro
+Data Analyst,Bangalore,3-5 Years,"Excel, SQL, Statistics, Tableau",1600000,Wipro
